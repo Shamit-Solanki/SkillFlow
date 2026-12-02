@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "vercel-build": "npx prisma generate && npx prisma db push && npx tsx prisma/seed.ts && next build",
     "start": "next start",
     "lint": "next lint",
     "seed": "npx tsx prisma/seed.ts",
@@ -33,7 +34,6 @@
     "zod": "^3.24.0"
   },
   "devDependencies": {
-    "@next/swc-darwin-arm64": "^16.3.8",
     "@types/node": "^20.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
